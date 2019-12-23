@@ -5,7 +5,7 @@ In order to obtain your personal SIGNET certificate which grants you access to t
 /make-request.sh -u -p -T 9999 your.email@provider 'Institution' 'Department' 'Full name'
 ```
 
-The bash script `make-request.sh`  can be found in link. You need to have curl and OpenSSL installed. After executing the script you should receive two files in your current folder:
+The bash script `make-request.sh`  can be found in [link](https://raw.githubusercontent.com/laspp/fri-hpc/master/Certs/make-request.sh). You need to have curl and OpenSSL installed. After executing the script you should receive two files in your current folder:
 
 ```
 FullName-YYYY-MM-DD.key
