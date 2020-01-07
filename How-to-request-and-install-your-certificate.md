@@ -56,7 +56,7 @@ echo -n "/C=SI/O=SiGNET/O=SLING/CN=voms.sling.si
 ```
 You can now try and create a proxy certificate to check if everything is working correctly:
 ```
-arcproxy -S gen.vo.sling.si
+arcproxy -S fri.vo.sling.si
 ```
 
 
