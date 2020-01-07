@@ -19,7 +19,7 @@ Next, run the following command:
 ```
 /make-request.sh -r XXXX -K FullName-YYYY-MM-DD.key
 ```
-The script installs the CA certificate into `/tmp` and creates a browser-importable certificate file `FullName-YYYY-MM-DD.p12` with both the key and CA in a certificate chain. You can now import this certificate in your browser and use it to log into your [virtual organization](https://voms.sling.si:8443/voms/fri.vo.sling.si/home/login.action).
+The script installs the CA certificate into `/tmp` and creates a browser-importable certificate file `FullName-YYYY-MM-DD.p12` with both the key and CA in a certificate chain. You can now import this certificate in your browser and use it to register into [FRI virtual organization](https://voms.sling.si:8443/voms/fri.vo.sling.si/home/login.action).
 
 ***
 ## Configure your system for submitting jobs to SLING infrastructure through ARC
