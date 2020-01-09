@@ -23,7 +23,7 @@ The script installs the CA certificate into `/tmp` and creates a browser-importa
 
 ***
 ## Configure your system for submitting jobs to SLING infrastructure through ARC
-First, you need to have an ARC client installed on your system. You can find the guides on how to install it on various systems [here](http://www.nordugrid.org/documents/arc-client-install.html).
+First, you need to have the ARC client installed on your system. You can find the guides on how to install it on various systems [here](http://www.nordugrid.org/documents/arc-client-install.html).
 
 Next, create the folder `.arc` in your home directory and copy both, your key and CA certificate file inside:
 ```
@@ -58,7 +58,7 @@ You can now try and create a proxy certificate to check if everything is working
 ```
 arcproxy -S fri.vo.sling.si
 ```
-
+Note that this will not work if you are not a member of FRI virtual organization.
 
 
 
