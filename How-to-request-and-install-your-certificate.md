@@ -12,7 +12,7 @@ FullName-YYYY-MM-DD.key
 FullName-YYYY-MM-DD.csr  
 ```
 
-Now you have successfully issued a request for your certificate. In a few days, you should receive an email with information on how to download your cert. The link in received the email should look like: `https://signet-ca.ijs.si:443/cgi-bin/pub/pki?cmd=getcert&key=XXXX&type=CERTIFICATE` where `XXXX` represents your cert number.
+Now you have successfully issued a request for your certificate. In a few days, you should receive an email with information on how to download your cert. The link in received the email should look like: `https://signet-ca.ijs.si:443/cgi-bin/pub/pki?cmd=getcert&key=XXXX&type=CERTIFICATE` where `XXXX` represents your certificate id.
 
 
 Next, run the following command:
