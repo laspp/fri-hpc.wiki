@@ -1,5 +1,5 @@
 ## Configure your system for submitting jobs to SLING infrastructure through ARC
-First, you need to have the ARC client installed on your system. You can find the guides on how to install it on various systems [here](http://www.nordugrid.org/documents/arc-client-install.html).
+This guide is intended for Linux systems only. First, you need to have the ARC client installed on your system. You can find the guides on how to install it on various systems [here](http://www.nordugrid.org/documents/arc-client-install.html).
 
 Next, create the folder `.arc` in your home directory and copy both, your key and CA certificate file inside:
 ```
