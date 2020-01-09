@@ -58,7 +58,7 @@ You can now try and create a proxy certificate to check if everything is working
 ```
 arcproxy -S fri.vo.sling.si
 ```
-Note that this will not work if you are not a member of FRI virtual organization.
+Note that this will not work if you are not a member of [FRI virtual organization](https://voms.sling.si:8443/voms/fri.vo.sling.si/home/login.action).
 
 
 
